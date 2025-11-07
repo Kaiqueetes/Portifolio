@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.0.0/dist/css/bootstrap.min.css"
+        integrity="sha384-Gn5384xqQ1aoWXA+058RXPxPg6fy4IWvTNh0E263XmFcJlSAwiGgFAW/dAiS6JXm" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.0.0/dist/js/bootstrap.min.js"
+        integrity="sha384-JZR6Spejh4U02d8jOt6vLEHfe/JQGiRRSQQxSfFWpi1MquVdAyjUar5+76PVCmYl" crossorigin="anonymous"
+        defer></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Css Owl-Carrousel -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css"
+        integrity="sha512-tS3S5qG0BlhnQROyJXvNjeEM4UpMXHrQfTGmbQ1gKmelCxlSEBUaxhRBj/EFTzpbP4RVSrpEikbmdJobCvhE3g=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.theme.default.css"
+        integrity="sha512-OTcub78R3msOCtY3Tc6FzeDJ8N9qvQn1Ph49ou13xgA9VsH9+LRxoFU6EqLhW4+PKRfU+/HReXmSZXHEkpYoOA=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <!-- JavaScript Owl-Carrousel -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"
+        integrity="sha512-v2CJ7UaYy4JwqLDIrZUI/4hqeoQieOmAZNXBeQyjo21dadnwR+8ZaIJVT8EE2iyI61OV8e6M8PP2/4hpQINQ/g=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" defer></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js"
+        integrity="sha512-bPs7Ae6pVvhOSiIcyUClR7/q2OAsRiovw4vAkX+zJbw3ShAeeqezq50RIIcIURq7Oa20rW2n2q+fyXBNcU9lrw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" defer></script>
+
+    <script src="script.js" defer></script>
+
+    <title>Portifólio</title>
+</head>
+
+<body>
+    <main class="flex" id="main">
+        <header>
+            <ul class="flex">
+                <li class="invisible"><i class="bi bi-list"></i></li>
+                <li><a href=""><i class="bi bi-house"></i>Home</a></li>
+                <li><a href="#aboutMe"><i class="bi bi-person-badge"></i>Sobre Mim</a></li>
+                <li><a href="#projects"><i class="bi bi-window-fullscreen"></i> Projetos</a></li>
+                <li><a href="#habilities"><i class="bi bi-lightning"></i>Habilidades</a></li>
+                <li><a href="#contact"><i class="bi bi-person-lines-fill"></i>Contato</a></li>
+                <div class="flex">
+                    <a href="..."><button id="curriculo" data-text="Currículo">Currículo<i class="bi bi-download"></i></button></a>
+                    <button onclick="darkMode()" id="toggleMode"><i id="switch" class="bi bi-moon-stars"></i></button>
+                </div>
+            </ul>
+        </header>
+        <div id="main-card">
+            <h2><b>Olá!</b> Sou o Kaique Eduardo</h2>
+            <div id="card-img" class="flex">
+                <img style="height: 99%; border-radius: 120px;" src="unnamed.jpg" alt="Minha foto de perfil">
+            </div>
+            <p>Sou técnico em TI e amo construir softwares. Amo trabalhar com inteligência artificial e possuo conhecimento em manutenção de computadores.</p>
+            <div class="languages" id="languagesPerfil">
+                <span>Python</span>
+                <span>HTML/CSS/JS</span>
+                <span>MySQL</span>
+                <span>C#</span>
+            </div>
+            <div id="btn-div" class="flex">
+                <button id="linkedin_btn" onclick="goLink('linkedin')">ver linkedin<i class="bi bi-linkedin"></i></button>
+                <button id="github_btn" onclick="goLink('github')">ver github<i class="bi bi-github"></i></button>
+            </div>
+        </div>
+    </main>
+    <section id="projects">
+        <h1 class="movLeftToRight">Projetos</h1>
+        <div id="carrousel">
+            <div class="owl-carousel owl-theme primeiro">
+                <div onclick='flipCard("f-proj-um", "b-proj-um", this)' class="item card" id="proj-um">
+                    <div class="card_inner">
+                        <div class="card_front" id="f-proj-um">
+                            <img src="site1.png" alt="">
+                        </div>
+                        <div class="card_back invisible" id="b-proj-um">
+                            <div class="card-body">
+                                <div class="row">
+                                    <h3 class="card-title">...</h3>
+                                    <a href="..." target="_blank" class="btn btn-light"><i class="bi bi-play"></i></a>
+                                </div>
+                                <p class="card-text"> Esse foi um dos meus primeiros sites</p>
+                                <div class="languages" id="languagesUsed">
+                                    <span>HTML/CSS</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div onclick='flipCard("f-proj-dois", "b-proj-dois", this)' class="item card" id="proj-dois">
+                    <div class="card_inner">
+                        <div class="card_front" id="f-proj-dois">
+                            <img src="site2.png" alt="">
+                        </div>
+                        <div class="card_back invisible" id="b-proj-dois">
+                            <div class="card-body">
+                                <div class="row">
+                                    <h3 class="card-title"></h3>
+                                    <a href="" target="_blank" class="btn btn-light"><i class="bi bi-github"></i></a>
+                                </div>
+                                <p class="card-text">......</p>
+                                <div class="languages" id="languagesUsed">
+                                    <span>HTML/CSS/JS</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="aboutMe">
+        <h1 class="movLeftToRight">Sobre mim</h1>
+        <p>
+            Sou desenvolvedor, mas sonho em ser engenheiro de software.
+            Minha real <b>paixão</b> por essa area é a possibilidade de <b>facilitar a vida das pessoas</b> atravéz de algo, <b>seja um programa complexo ou uma solução simples</b>, que eu possa fazer usando lógica e um computador (e talvez outros recursos).
+        </p>
+
+        <div id="saibaMais">
+            <span id="spanSaibaMais">Saiba mais sobre mim <i class="bi bi-arrow-right"></i></span>
+            <button class="btn btn-dark">Baixar currículo</button>
+        </div>
+        <div id="container-timeline" class="flex">
+            <div>
+                <span>2020</span>
+                <div class="timeline-row">
+                    <div class="square flex">
+                        <i class="bi bi-book"></i>
+                        <div class="line"></div>
+                    </div>
+                    <p>Foi aqui que começei a me interessar por programação. Na pademia entrei em contato com diversas tecnologias que me proporcionaram o EAD na minha antiga escola. Começei a conhecer as IAs e em <b id="cursorPy">programar por interece próprio.</b></p>
+                </div>
+            </div>
+            <div>
+                <span>2023</span>
+                <div class="timeline-row">
+                    <div class="square flex">
+                        <i class="bi bi-virus2"></i>
+                        <div class="line"></div>
+                    </div>
+                    <p>Começei a estudar no <a href="https://www.cotemig.com.br/" target="_blank"><b id="cursorCotemig">Cotemig</b></a>. Consegui apreder linguagens e bibliotecas fora do currículo de ensino, como o próprio HTML e CSS. Essas linguagens me ajudaram na compreensão de outras. Completei também aluguns cursos de  <b id="cursos">outras plataformas de ensino.</b></p>
+                </div>
+            </div>
+            <div>
+                <span>2024</span>
+                <div class="timeline-row">
+                    <div class="square flex">
+                        <i class="bi bi-trophy"></i>
+                        <div class="line"></div>
+                    </div>
+                    <p>
+                        Começei a aprender MySQL, C# e iniciar o estudo formal de HTML e CSS na escola. <b id="cursorTrophy"></b>
+                    </p>
+                </div>
+            </div>
+        </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="flex" id="habilities">
+        <h1 class="movrightToLeft">Habilidades</h1>
+        <div id="container-habilities" class="flex">
+            <div class="flex">
+                <span>Python</span>
+                <span>HTML/CSS/JS</span>
+                <span>MySQL</span>
+                <span>C#</span>
+                <span>Photoshop</span>
+            </div>
+            <div class="flex">
+                <div class="progress">
+                    <div class="progress-bar bg-danger" style="width: 65%;" role="progressbar" aria-valuenow="65" aria-valuemin="0" aria-valuemax="100"></div>
+                </div>
+                <div class="progress">
+                    <div class="progress-bar bg-warning w-50" role="progressbar" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100"></div>
+                </div>
+                <div class="progress">
+                    <div class="progress-bar bg-warning" style="width: 58%;" role="progressbar" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100"></div>
+                </div>
+                <div class="progress">
+                    <div class="progress-bar bg-warning" style="width: 55%;"  role="progressbar" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100"></div>
+                </div>
+                <div class="progress">
+                    <div class="progress-bar bg-success" style="width: 40%;" role="progressbar" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100"></div>
+                </div>
+            </div>
+        </div>
+        <div id="barrasdeProgressoNova" class="flex invisible">
+            <span>Python</span>
+            <div class="progress">
+                <div class="progress-bar bg-danger w-75" role="progressbar" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100"></div>
+            </div>
+            <span>HTML/CSS/JS</span>
+            <div class="progress">
+                <div class="progress-bar bg-danger" style="width: 65%;" role="progressbar" aria-valuenow="65" aria-valuemin="0" aria-valuemax="100"></div>
+            </div>
+            <span>UI/UX</span>
+            <div class="progress">
+                <div class="progress-bar bg-warning w-50" role="progressbar" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100"></div>
+            </div>
+            <span>MySQL</span>
+            <div class="progress">
+                <div class="progress-bar bg-warning" style="width: 58%;" role="progressbar" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100"></div>
+            </div>
+            <span>C#</span>
+            <div class="progress">
+                <div class="progress-bar bg-warning" style="width: 55%;"  role="progressbar" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100"></div>
+            </div>
+            <span>Vue</span>
+            <div class="progress">
+                <div class="progress-bar bg-success" style="width: 40%;" role="progressbar" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100"></div>
+            </div>
+            <span>React</span>
+            <div class="progress">
+                <div class="progress-bar bg-success w-25" role="progressbar" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100"></div>
+            </div>
+            <span>Photoshop</span>
+            <div class="progress">
+                <div class="progress-bar bg-success" style="width: 30%;"  role="progressbar" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100"></div>
+            </div>
+        </div>
+    </div>
+
+        <div id="softSkills" class="flex">
+            <ol class="flex" style="list-style: upper-roman; flex-direction: column;">
+                <li>Empatia</li>
+                <li>Proatividade</li>
+                <li>Diciplina</li>
+            </ol>
+
+            <div class="line rotate" style="width: 100px"></div>
+
+            <ul>
+                <li>
+                    <i style="color: black;" class="bi bi-globe"></i>
+                    débutant na língua francesa</li>
+                <li>
+                    <i class="bi bi-rocket-takeoff-fill"></i>
+                    Centificações cisco networking academy</li>
+                <li>
+                    <i class="bi bi-book"></i>
+                    pendente</li>
+                <li>
+                    <i class="bi bi-tools"></i>
+                    Manutenção de computadores</li>
+                <li>
+                    <i class="bi bi-robot"></i>
+                    Robótica</li>
+            </ul>
+        </div>
+    </section>
+
+    <section id="contact" class="flex">
+        <h1 class="movrightToLeft">Contato</h1>
+        <div>
+            <h2>Contato</h2>
+            <p>Possui um negócio e que impulcionar suas vendas atravéz de um site ou aplicativo, precisa de ou deseja um software, entre em cotato. Vamos, juntos, resolver seus problemas!</p>
+        </div>
+        <div class="flex">
+            <input type="text" placeholder="Nome">
+            <input type="email" placeholder="Email">
+            <textarea name="" id="" placeholder="Mensagem">
+            </textarea>
+            <button id="glass-btn">Enviar</button>
+        </div>
+    </section>
+
+
+    <footer  class="container-fluid">
+        <div class="row">
+            <div class="col">
+                <h2>kaique eduardo trindade</h2>
+                <p>Espero que tenha gostado dos meus projetos, currículo e, acima de tudo, da minha pessoa</p>
+            </div>
+        </div>
+        <div class="row">
+            <div class="col">
+                <a href="..." download>
+                    Baixar Currículo
+                    <i class="bi bi-file-earmark-arrow-down"></i>
+                </a>
+            </div>
+            <div class="col">
+                <span>2024</span>
+            </div>
+            <div class="col">
+                <nav class="flex">
+                    <i class="bi bi-linkedin"  onclick="goLink('linkedin')"></i>
+                    <i class="bi bi-github"  onclick="goLink('github')"></i>
+                    <i class="bi bi-envelope" onclick="copyMail()"></i>
+                </nav>
+            </div>
+        </div>
+    </footer>
+
+</body>
+
+</html>
